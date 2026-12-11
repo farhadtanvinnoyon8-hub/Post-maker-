@@ -1,0 +1,9 @@
+{
+  "name": "postmaker8",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-10",
+  "keep_vars": true,
+  "kv_namespaces": [
+    { "binding": "BOT_KV" }
+  ]
+}
